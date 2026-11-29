@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-29T10:46:36+00:00",
+  "generated_at_utc": "2026-11-29T14:27:20+00:00",
   "as_of": "2026-11-29",
-  "source": "groq | openai/gpt-oss-120b | 1.7s",
-  "text": "Activity in the last four full weeks showed 13,075 registered residential sales valued at AED 37.74\u202fbillion, a rise of 12.6% compared with the preceding four-week period. Mortgage registrations reached 5,491, reflecting continued financing activity.\n\nThe median residential price moved",
+  "source": "groq | qwen/qwen3.8-27b | 1.7s",
+  "text": "Dubai registered 13,075 residential sales totaling AED 37,744,906,472 in the last four weeks, a 12.6 percent increase in volume compared to the previous four weeks. Mortgage registrations were recorded separately at 5,491, distinct from the sales count. The market remains heavily weighted toward off-plan transactions, which accounted for 56.8 percent of all registered sales during this period.\n\nThe median residential price per square foot rose to AED 1,734, representing a 2.7 percent increase from the previous four-week median of AED 1,688. This pricing trend aligns with the broader value growth of 10.0 percent in total transaction value. The data reflects registered transactions only, excluding bulk deals and partial-share transfers that are filtered out of the benchmark calculations.\n\nRental activity saw 107,791 Ejari contracts registered, with 52.6 percent classified as renewals. The median annual residential rent stood at AED 67,144. In terms of yields, International City Phase 1 leads with an estimated gross yield of 8.7 percent for flats, followed by Zaabeel First at 7.6 percent and Town Square at 7.0 percent. These figures are based on median rents and prices for specific property types within the benchmark filters.\n\nPrice momentum varies significantly by area. Al Yufrah 1 shows the strongest heating with a 24.3 percent increase in median price per square foot over twelve weeks, while Saih Shuaib 1 cools the most at minus 29.2 percent. The anomaly monitor flagged 951 sales in the last 60 days priced more than 35 percent away from their comparable cell median. All figures are derived from registered DLD data and Ejari contracts, using medians and strict benchmark filters to ensure statistical integrity.",
   "facts": {
     "as_of": "2026-11-29",
     "coverage_from": "2026-01-01",
@@ -43,7 +43,7 @@
       },
       {
         "area": "Jumeirah Village Circle",
-        "sales_12w": 2554,
+        "sales_12w": 2555,
         "median_ppsqft_12w": 1451.0,
         "ppsqft_change_12w": 0.021,
         "gross_yield_est": 0.063
@@ -73,7 +73,7 @@
         "area": "Dubai Land Residence Complex",
         "sales_12w": 1147,
         "median_ppsqft_12w": 1429.75,
-        "ppsqft_change_12w": 0.037,
+        "ppsqft_change_12w": 0.036,
         "gross_yield_est": null
       },
       {
@@ -190,10 +190,10 @@
         "gross_yield_est": 0.064,
         "yield_sub_type": "Flat",
         "median_rent_12w": 60000.0,
-        "median_ppsqft_12w": 1454.0
+        "median_ppsqft_12w": 1455.0
       }
     ],
-    "anomaly_count_60d": 959,
+    "anomaly_count_60d": 951,
     "top_projects": [
       {
         "project": "Binghatti Skyterraces",

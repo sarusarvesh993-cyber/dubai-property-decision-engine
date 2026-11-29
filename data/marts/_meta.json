@@ -1,19 +1,19 @@
 {
-  "built_at_utc": "2026-11-29T10:46:32+00:00",
+  "built_at_utc": "2026-11-29T14:27:14+00:00",
   "tx_first_date": "2026-01-01",
   "tx_last_date": "2026-11-29",
   "rt_first_date": "2026-01-01",
   "rt_last_date": "2026-11-28",
-  "tx_rows": 205727,
+  "tx_rows": 205730,
   "rt_rows": 827619,
   "mart_rows": {
     "mart_weekly_sales": 48,
     "mart_weekly_rents": 48,
     "mart_area_month": 3135,
     "mart_area_summary": 225,
-    "mart_price_bands": 2295,
+    "mart_price_bands": 2294,
     "mart_rent_benchmarks": 3375,
-    "mart_anomalies": 959,
+    "mart_anomalies": 951,
     "mart_top_projects": 1368,
     "dim_area": 280
   },
