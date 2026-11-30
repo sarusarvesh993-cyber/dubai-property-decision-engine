@@ -1,10 +1,10 @@
 # Data quality report
 
-_Generated 2026-11-30T11:59:10+00:00. Regenerated on every pipeline run._
+_Generated 2026-11-30T17:11:48+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 206,144 rows, 2026-01-01 to 2026-11-30 |
+| Transactions loaded | PASS | 206,248 rows, 2026-01-01 to 2026-11-30 |
 | Rent contracts loaded | PASS | 828,339 rows, 2026-01-01 to 2026-11-29 |
 | Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
@@ -27,23 +27,23 @@ _Generated 2026-11-30T11:59:10+00:00. Regenerated on every pipeline run._
 ```json
 {
   "transactions": {
-    "rows": 206144,
-    "sales": 146385,
-    "mortgages": 45716,
+    "rows": 206248,
+    "sales": 146447,
+    "mortgages": 45740,
     "areas": 251,
     "projects": 3353,
-    "offplan_share_of_sales": 0.6648290466919424,
+    "offplan_share_of_sales": 0.664807063306179,
     "procedures": {
-      "Sell - Pre registration": 97321,
-      "Sale": 37247,
-      "Mortgage Registration": 30333,
-      "Delayed Sell": 11486,
-      "Grant": 7261,
-      "Delayed Mortgage": 4379,
+      "Sell - Pre registration": 97359,
+      "Sale": 37267,
+      "Mortgage Registration": 30349,
+      "Delayed Sell": 11490,
+      "Grant": 7264,
+      "Delayed Mortgage": 4382,
       "Portfolio Mortgage Registration": 4222,
-      "Development Registration Pre-Registration": 2193,
+      "Development Registration Pre-Registration": 2205,
       "Modify Mortgage": 1947,
-      "Grant Pre-Registration": 1585
+      "Grant Pre-Registration": 1586
     }
   },
   "rents": {
