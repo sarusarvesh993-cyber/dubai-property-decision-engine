@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-11-29T14:27:16+00:00",
+  "generated_at_utc": "2026-11-30T11:59:10+00:00",
   "checks": [
     {
       "check": "Transactions loaded",
       "status": "PASS",
-      "detail": "205,730 rows, 2026-01-01 to 2026-11-29"
+      "detail": "206,144 rows, 2026-01-01 to 2026-11-30"
     },
     {
       "check": "Rent contracts loaded",
       "status": "PASS",
-      "detail": "827,619 rows, 2026-01-01 to 2026-11-28"
+      "detail": "828,339 rows, 2026-01-01 to 2026-11-29"
     },
     {
       "check": "Transactions fresh within 3 days",
@@ -59,7 +59,7 @@
     {
       "check": "Sales outlier rate < 5%",
       "status": "PASS",
-      "detail": "1.77% flagged by robust z-score"
+      "detail": "1.76% flagged by robust z-score"
     },
     {
       "check": "Rents ROOMS null (known gateway gap; size bands used instead)",
@@ -79,38 +79,38 @@
     {
       "check": "Sales in communities with rent coverage >= 70% (after crosswalk)",
       "status": "PASS",
-      "detail": "74.4% of sales can be matched to Ejari benchmarks"
+      "detail": "74.3% of sales can be matched to Ejari benchmarks"
     },
     {
       "check": "Weekly volume within 50-200% of median (last full week)",
       "status": "PASS",
-      "detail": "last full week 2,456 vs median 3,000"
+      "detail": "last full week 2,375 vs median 2,988"
     }
   ],
   "profile": {
     "transactions": {
-      "rows": 205730,
-      "sales": 146112,
-      "mortgages": 45610,
+      "rows": 206144,
+      "sales": 146385,
+      "mortgages": 45716,
       "areas": 251,
-      "projects": 3352,
-      "offplan_share_of_sales": 0.6651199080157687,
+      "projects": 3353,
+      "offplan_share_of_sales": 0.6648290466919424,
       "procedures": {
-        "Sell - Pre registration": 97182,
-        "Sale": 37134,
-        "Mortgage Registration": 30241,
-        "Delayed Sell": 11465,
-        "Grant": 7240,
-        "Delayed Mortgage": 4369,
+        "Sell - Pre registration": 97321,
+        "Sale": 37247,
+        "Mortgage Registration": 30333,
+        "Delayed Sell": 11486,
+        "Grant": 7261,
+        "Delayed Mortgage": 4379,
         "Portfolio Mortgage Registration": 4222,
-        "Development Registration Pre-Registration": 2185,
-        "Modify Mortgage": 1945,
-        "Grant Pre-Registration": 1583
+        "Development Registration Pre-Registration": 2193,
+        "Modify Mortgage": 1947,
+        "Grant Pre-Registration": 1585
       }
     },
     "rents": {
-      "rows": 827619,
-      "renewal_share": 0.5500067059842754,
+      "rows": 828339,
+      "renewal_share": 0.5500368810354215,
       "areas": 198,
       "usage": {
         "Residential": 563412,
@@ -121,14 +121,14 @@
         "Health Facility": 89
       },
       "sub_types": {
-        "Flat": 545595,
-        "Office": 112460,
-        "Shop": 59368,
-        "Villa": 54589,
+        "Flat": 546187,
+        "Office": 112475,
+        "Shop": 59392,
+        "Villa": 54649,
         "Labor Camps": 19174,
-        "Warehouse": 8432,
-        "Hotel": 7049,
-        "Studio ": 6467
+        "Warehouse": 8439,
+        "Hotel": 7061,
+        "Studio ": 6469
       }
     }
   },
