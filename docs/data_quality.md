@@ -1,11 +1,11 @@
 # Data quality report
 
-_Generated 2026-12-01T19:40:36+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-02T00:05:13+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 207,215 rows, 2026-01-01 to 2026-12-01 |
-| Rent contracts loaded | PASS | 832,300 rows, 2026-01-01 to 2026-11-30 |
+| Transactions loaded | PASS | 207,440 rows, 2026-01-01 to 2026-12-01 |
+| Rent contracts loaded | PASS | 836,234 rows, 2026-01-01 to 2026-12-01 |
 | Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Transaction duplicates < 0.5% (outside multi-unit deals) | PASS | 0.00% duplicate rows on id+price+size+procedure among single-unit transactions |
@@ -27,28 +27,28 @@ _Generated 2026-12-01T19:40:36+00:00. Regenerated on every pipeline run._
 ```json
 {
   "transactions": {
-    "rows": 207215,
-    "sales": 147042,
-    "mortgages": 45941,
+    "rows": 207440,
+    "sales": 147238,
+    "mortgages": 45961,
     "areas": 251,
-    "projects": 3353,
-    "offplan_share_of_sales": 0.6642251873614341,
+    "projects": 3354,
+    "offplan_share_of_sales": 0.664393702712615,
     "procedures": {
-      "Sell - Pre registration": 97669,
-      "Sale": 37508,
-      "Mortgage Registration": 30493,
-      "Delayed Sell": 11533,
-      "Grant": 7347,
-      "Delayed Mortgage": 4411,
+      "Sell - Pre registration": 97824,
+      "Sale": 37534,
+      "Mortgage Registration": 30508,
+      "Delayed Sell": 11548,
+      "Grant": 7354,
+      "Delayed Mortgage": 4413,
       "Portfolio Mortgage Registration": 4222,
       "Development Registration Pre-Registration": 2244,
-      "Modify Mortgage": 1951,
-      "Grant Pre-Registration": 1613
+      "Modify Mortgage": 1954,
+      "Grant Pre-Registration": 1615
     }
   },
   "rents": {
-    "rows": 832300,
-    "renewal_share": 0.5499975970203052,
+    "rows": 836234,
+    "renewal_share": 0.5499250209869486,
     "areas": 198,
     "usage": {
       "Residential": 563412,
@@ -59,14 +59,14 @@ _Generated 2026-12-01T19:40:36+00:00. Regenerated on every pipeline run._
       "Health Facility": 89
     },
     "sub_types": {
-      "Flat": 548855,
-      "Office": 112961,
-      "Shop": 59665,
-      "Villa": 54931,
-      "Labor Camps": 19241,
-      "Warehouse": 8483,
-      "Hotel": 7103,
-      "Studio ": 6511
+      "Flat": 551612,
+      "Office": 113363,
+      "Shop": 59927,
+      "Villa": 55225,
+      "Labor Camps": 19301,
+      "Warehouse": 8546,
+      "Hotel": 7120,
+      "Studio ": 6543
     }
   }
 }
