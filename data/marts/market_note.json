@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-03T00:48:59+00:00",
-  "as_of": "2026-12-02",
-  "source": "groq | qwen/qwen3.8-27b | 1.4s",
-  "text": "Registered residential sales reached 12,356 units in the last four weeks, totaling AED 36,713,479,005. This represents a 4.7 percent increase in volume and a 5.1 percent rise in value compared to the previous four weeks. Mortgage registrations were recorded separately at 5,745, reflecting distinct legal instruments rather than a subset of sales transactions.\n\nThe median residential price per square foot stood at AED 1,700, up 0.4 percent from the prior period. Off-plan transactions accounted for 57 percent of total sales volume. In the rental sector, 103,817 Ejari contracts were registered with renewals comprising 53.1 percent of the total. The median annual residential rent was AED 66,289.\n\nTop performing areas by sales volume include Jumeirah Village Circle with 2,524 sales and Dubai South with 2,518 sales over twelve weeks. Jumeirah Village Circle shows a 2.5 percent price increase and an estimated gross yield of 6.2 percent. Dubai South prices fell 5.6 percent with a 4.8 percent yield. Al Yufrah 1 leads price appreciation at 23.5 percent, while Saih Shuaib 1 shows the steepest decline at 29.2 percent. International City Phase 1 offers the highest estimated gross yield at 8.6 percent for flats.\n\nInvestors should note that 927 sales in the last 60 days deviated significantly from comparable medians. These figures are derived from registered DLD data and Ejari contracts using medians and strict benchmark filters that exclude bulk deals, partial shares, and statistical outliers.",
+  "generated_at_utc": "2026-12-03T05:20:09+00:00",
+  "as_of": "2026-12-03",
+  "source": "groq | qwen/qwen3.8-27b | 1.3s",
+  "text": "Dubai registered 12,356 residential sales totaling AED 36,713,479,005 in the last four weeks, a 4.7 percent increase over the previous period. Mortgage registrations reached 5,745, recorded separately from sales. The top volume areas by twelve-week sales include Jumeirah Village Circle with 2,518 transactions and Dubai South with 2,494. Business Bay followed with 1,563 sales, while Down Town Jabal Ali recorded 1,341 and Al Hebiah Fifth logged 1,278.\n\nThe median residential price per square foot stood at AED 1,700, up 0.4 percent from the prior four weeks. Off-plan transactions accounted for 57.0 percent of sales volume. In the rental market, 103,817 Ejari contracts were registered with a renewal share of 53.1 percent. The median annual residential rent was AED 66,289.\n\nTwelve-week price movements show heating in Al Yufrah 1 at 23.2 percent and Tecom Site A at 11.3 percent. Dubai Industrial City rose 9.6 percent, Emaar South 6.3 percent, and Dubai Production City 6.0 percent. Cooling areas include Saih Shuaib 1 down 29.2 percent and Wadi Al Safa 4 down 18.8 percent. Al Hebiah First fell 18.3 percent, Jumeirah Lakes Towers 13.1 percent, and Sama Al Jadaf 12.8 percent.\n\nHighest estimated gross yields appear in International City Ph 1 at 8.6 percent and Town Square at 7.0 percent. Dubai Sports City offers 6.6 percent, while Dubai Studio City and Dubai Production City both show 6.4 percent. The anomaly monitor flagged 921 sales in the last 60 days priced more than 35 percent away from comparable medians. Figures reflect registered DLD data and Ejari contracts using medians and benchmark filters that exclude bulk deals and outliers.",
   "facts": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "coverage_from": "2026-01-01",
     "weeks_available": 49,
     "last4w": {
@@ -36,30 +36,30 @@
     "top_areas_by_sales": [
       {
         "area": "Jumeirah Village Circle",
-        "sales_12w": 2524,
+        "sales_12w": 2518,
         "median_ppsqft_12w": 1458.8,
         "ppsqft_change_12w": 0.025,
         "gross_yield_est": 0.062
       },
       {
         "area": "Dubai South",
-        "sales_12w": 2518,
-        "median_ppsqft_12w": 1613.0,
-        "ppsqft_change_12w": -0.056,
+        "sales_12w": 2494,
+        "median_ppsqft_12w": 1611.3,
+        "ppsqft_change_12w": -0.057,
         "gross_yield_est": 0.048
       },
       {
         "area": "Business Bay",
-        "sales_12w": 1568,
-        "median_ppsqft_12w": 2142.65,
-        "ppsqft_change_12w": -0.011,
+        "sales_12w": 1563,
+        "median_ppsqft_12w": 2141.6,
+        "ppsqft_change_12w": -0.007,
         "gross_yield_est": 0.052
       },
       {
         "area": "Down Town Jabal Ali",
-        "sales_12w": 1350,
-        "median_ppsqft_12w": 1741.2,
-        "ppsqft_change_12w": 0.003,
+        "sales_12w": 1341,
+        "median_ppsqft_12w": 1742.3,
+        "ppsqft_change_12w": 0.004,
         "gross_yield_est": 0.06
       },
       {
@@ -71,23 +71,23 @@
       },
       {
         "area": "Dubai Land Residence Complex",
-        "sales_12w": 1154,
-        "median_ppsqft_12w": 1434.3,
+        "sales_12w": 1150,
+        "median_ppsqft_12w": 1434.4,
         "ppsqft_change_12w": 0.043,
         "gross_yield_est": null
       },
       {
         "area": "Majan",
-        "sales_12w": 971,
-        "median_ppsqft_12w": 1420.8,
-        "ppsqft_change_12w": -0.006,
+        "sales_12w": 956,
+        "median_ppsqft_12w": 1422.0,
+        "ppsqft_change_12w": -0.001,
         "gross_yield_est": null
       },
       {
         "area": "Palm Deira",
-        "sales_12w": 894,
-        "median_ppsqft_12w": 2410.5,
-        "ppsqft_change_12w": -0.04,
+        "sales_12w": 893,
+        "median_ppsqft_12w": 2408.65,
+        "ppsqft_change_12w": -0.039,
         "gross_yield_est": 0.036
       }
     ],
@@ -95,9 +95,9 @@
     "heating": [
       {
         "area": "Al Yufrah 1",
-        "ppsqft_change_12w": 0.235,
-        "n_bench_12w": 345,
-        "offplan_share_12w": 0.577
+        "ppsqft_change_12w": 0.232,
+        "n_bench_12w": 342,
+        "offplan_share_12w": 0.583
       },
       {
         "area": "Tecom Site A",
@@ -107,9 +107,9 @@
       },
       {
         "area": "Dubai Industrial City",
-        "ppsqft_change_12w": 0.1,
-        "n_bench_12w": 202,
-        "offplan_share_12w": 0.925
+        "ppsqft_change_12w": 0.096,
+        "n_bench_12w": 199,
+        "offplan_share_12w": 0.924
       },
       {
         "area": "Emaar South",
@@ -119,9 +119,9 @@
       },
       {
         "area": "Dubai Production City",
-        "ppsqft_change_12w": 0.058,
-        "n_bench_12w": 438,
-        "offplan_share_12w": 0.593
+        "ppsqft_change_12w": 0.06,
+        "n_bench_12w": 437,
+        "offplan_share_12w": 0.592
       }
     ],
     "cooling": [
@@ -133,26 +133,26 @@
       },
       {
         "area": "Wadi Al Safa 4",
-        "ppsqft_change_12w": -0.2,
-        "n_bench_12w": 49,
-        "offplan_share_12w": 0.961
+        "ppsqft_change_12w": -0.188,
+        "n_bench_12w": 48,
+        "offplan_share_12w": 0.96
       },
       {
         "area": "Al Hebiah First",
-        "ppsqft_change_12w": -0.184,
-        "n_bench_12w": 568,
+        "ppsqft_change_12w": -0.183,
+        "n_bench_12w": 547,
         "offplan_share_12w": 1.0
       },
       {
         "area": "Jumeirah Lakes Towers",
-        "ppsqft_change_12w": -0.132,
+        "ppsqft_change_12w": -0.131,
         "n_bench_12w": 269,
         "offplan_share_12w": 0.338
       },
       {
         "area": "Sama Al Jadaf",
-        "ppsqft_change_12w": -0.127,
-        "n_bench_12w": 383,
+        "ppsqft_change_12w": -0.128,
+        "n_bench_12w": 380,
         "offplan_share_12w": 0.99
       }
     ],
@@ -179,33 +179,33 @@
         "median_ppsqft_12w": 1172.0
       },
       {
+        "area": "Dubai Studio City",
+        "gross_yield_est": 0.064,
+        "yield_sub_type": "Flat",
+        "median_rent_12w": 60000.0,
+        "median_ppsqft_12w": 1450.0
+      },
+      {
         "area": "Dubai Production City",
         "gross_yield_est": 0.064,
         "yield_sub_type": "Flat",
         "median_rent_12w": 63000.0,
         "median_ppsqft_12w": 1434.0
-      },
-      {
-        "area": "Dubai Studio City",
-        "gross_yield_est": 0.064,
-        "yield_sub_type": "Flat",
-        "median_rent_12w": 60000.0,
-        "median_ppsqft_12w": 1454.0
       }
     ],
-    "anomaly_count_60d": 927,
+    "anomaly_count_60d": 921,
     "top_projects": [
       {
         "project": "Binghatti Skyterraces",
         "area": "Al Hebiah First",
-        "sales": 683,
+        "sales": 662,
         "median_ppsqft": 1503.0
       },
       {
         "project": "RAW DISTRICT 2 BY IMTIAZ",
         "area": "Down Town Jabal Ali",
-        "sales": 524,
-        "median_ppsqft": 1847.0
+        "sales": 519,
+        "median_ppsqft": 1840.0
       },
       {
         "project": "DAMAC LAGOONS - LAGOON VIEWS 13",
