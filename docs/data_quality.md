@@ -1,12 +1,12 @@
 # Data quality report
 
-_Generated 2026-12-04T03:24:56+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-04T06:09:07+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 207,524 rows, 2026-01-01 to 2026-12-03 |
+| Transactions loaded | PASS | 207,525 rows, 2026-01-01 to 2026-12-04 |
 | Rent contracts loaded | PASS | 837,432 rows, 2026-01-01 to 2026-12-03 |
-| Transactions fresh within 3 days | PASS | latest registration 1 day(s) old |
+| Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Transaction duplicates < 0.5% (outside multi-unit deals) | PASS | 0.00% duplicate rows on id+price+size+procedure among single-unit transactions |
 | No land plots in the pricing universe | PASS | 0.00% of eligible sales are land plots |
@@ -27,15 +27,15 @@ _Generated 2026-12-04T03:24:56+00:00. Regenerated on every pipeline run._
 ```json
 {
   "transactions": {
-    "rows": 207524,
-    "sales": 147312,
+    "rows": 207525,
+    "sales": 147313,
     "mortgages": 45966,
     "areas": 251,
     "projects": 3354,
-    "offplan_share_of_sales": 0.6644876181166504,
+    "offplan_share_of_sales": 0.6644831073971748,
     "procedures": {
       "Sell - Pre registration": 97887,
-      "Sale": 37544,
+      "Sale": 37545,
       "Mortgage Registration": 30511,
       "Delayed Sell": 11549,
       "Grant": 7357,

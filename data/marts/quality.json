@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-04T03:24:56+00:00",
+  "generated_at_utc": "2026-12-04T06:09:07+00:00",
   "checks": [
     {
       "check": "Transactions loaded",
       "status": "PASS",
-      "detail": "207,524 rows, 2026-01-01 to 2026-12-03"
+      "detail": "207,525 rows, 2026-01-01 to 2026-12-04"
     },
     {
       "check": "Rent contracts loaded",
@@ -14,7 +14,7 @@
     {
       "check": "Transactions fresh within 3 days",
       "status": "PASS",
-      "detail": "latest registration 1 day(s) old"
+      "detail": "latest registration 0 day(s) old"
     },
     {
       "check": "Rents fresh within 3 days",
@@ -89,15 +89,15 @@
   ],
   "profile": {
     "transactions": {
-      "rows": 207524,
-      "sales": 147312,
+      "rows": 207525,
+      "sales": 147313,
       "mortgages": 45966,
       "areas": 251,
       "projects": 3354,
-      "offplan_share_of_sales": 0.6644876181166504,
+      "offplan_share_of_sales": 0.6644831073971748,
       "procedures": {
         "Sell - Pre registration": 97887,
-        "Sale": 37544,
+        "Sale": 37545,
         "Mortgage Registration": 30511,
         "Delayed Sell": 11549,
         "Grant": 7357,
