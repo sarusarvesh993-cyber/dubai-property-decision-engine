@@ -1,12 +1,12 @@
 # Data quality report
 
-_Generated 2026-12-03T05:20:06+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-04T03:24:56+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
 | Transactions loaded | PASS | 207,524 rows, 2026-01-01 to 2026-12-03 |
-| Rent contracts loaded | PASS | 836,888 rows, 2026-01-01 to 2026-12-02 |
-| Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
+| Rent contracts loaded | PASS | 837,432 rows, 2026-01-01 to 2026-12-03 |
+| Transactions fresh within 3 days | PASS | latest registration 1 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Transaction duplicates < 0.5% (outside multi-unit deals) | PASS | 0.00% duplicate rows on id+price+size+procedure among single-unit transactions |
 | No land plots in the pricing universe | PASS | 0.00% of eligible sales are land plots |
@@ -47,8 +47,8 @@ _Generated 2026-12-03T05:20:06+00:00. Regenerated on every pipeline run._
     }
   },
   "rents": {
-    "rows": 836888,
-    "renewal_share": 0.5499314125665561,
+    "rows": 837432,
+    "renewal_share": 0.5499431595640004,
     "areas": 198,
     "usage": {
       "Residential": 563412,
@@ -59,14 +59,14 @@ _Generated 2026-12-03T05:20:06+00:00. Regenerated on every pipeline run._
       "Health Facility": 89
     },
     "sub_types": {
-      "Flat": 552161,
-      "Office": 113374,
-      "Shop": 59941,
-      "Villa": 55263,
+      "Flat": 552597,
+      "Office": 113384,
+      "Shop": 59958,
+      "Villa": 55308,
       "Labor Camps": 19306,
-      "Warehouse": 8548,
-      "Hotel": 7125,
-      "Studio ": 6543
+      "Warehouse": 8549,
+      "Hotel": 7134,
+      "Studio ": 6547
     }
   }
 }

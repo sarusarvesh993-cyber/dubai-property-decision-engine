@@ -1,11 +1,11 @@
 {
-  "built_at_utc": "2026-12-03T05:20:04+00:00",
+  "built_at_utc": "2026-12-04T03:24:55+00:00",
   "tx_first_date": "2026-01-01",
   "tx_last_date": "2026-12-03",
   "rt_first_date": "2026-01-01",
-  "rt_last_date": "2026-12-02",
+  "rt_last_date": "2026-12-03",
   "tx_rows": 207524,
-  "rt_rows": 836888,
+  "rt_rows": 837432,
   "mart_rows": {
     "mart_weekly_sales": 49,
     "mart_weekly_rents": 49,
