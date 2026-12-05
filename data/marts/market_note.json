@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-05T11:00:08+00:00",
+  "generated_at_utc": "2026-12-05T14:34:02+00:00",
   "as_of": "2026-12-05",
-  "source": "groq | qwen/qwen3.8-27b | 1.4s",
-  "text": "Registered residential sales reached 12,356 units in the last four weeks, representing a total value of AED 36,713,479,005. This volume is 4.7 percent higher than the previous four-week period. Mortgage registrations are tracked separately and totaled 5,745 during the same interval. The off-plan share of sales stood at 57 percent, slightly below the 58.4 percent recorded in the prior period.\n\nThe median residential price per square foot increased to AED 1,700, a 0.4 percent rise from the previous four-week median of AED 1,693. In the rental market, 103,817 Ejari contracts were registered with a renewal share of 53.1 percent. The median annual residential rent is AED 66,289. Top performing areas by sales volume include Jumeirah Village Circle with 2,466 sales and Dubai South with 2,350 sales over the last twelve weeks.\n\nPrice momentum varies significantly across communities. Al Yufrah 1 shows the strongest heating with a 21.8 percent increase in median price per square foot over twelve weeks. Conversely, Saih Shuaib 1 is cooling with a 29.2 percent decline. For yield investors, International City Ph 1 offers the highest estimated gross yield at 8.7 percent for flats, followed by Town Square at 7.0 percent. Business Bay maintains a median price of AED 2,142 per square foot with a 5.2 percent gross yield.\n\nInvestors should note that 901 residential sales in the last 60 days deviated more than 35 percent from their comparable cell medians. These figures are derived from registered DLD data and Ejari contracts using median calculations and strict benchmark filters that exclude bulk deals, partial shares, and statistical outliers.",
+  "source": "groq | qwen/qwen3.8-27b | 1.5s",
+  "text": "Registered sales activity reached 12,356 units in the last four weeks, representing a 4.7 percent increase over the prior period. The total transaction value stood at AED 36,713,479,005, which is a 5.1 percent rise from the previous four weeks. Mortgage registrations were recorded separately at 5,745, indicating distinct financing activity alongside direct sales.\n\nThe median residential price per square foot was AED 1,700, showing a 0.4 percent increase compared to the previous four weeks. Off-plan transactions accounted for 57 percent of the total sales volume. This share is slightly lower than the 58.4 percent recorded in the preceding period, suggesting a marginal shift in the composition of registered transactions.\n\nRental market data shows 103,817 Ejari contracts registered, with renewals making up 53.1 percent of the total. The median annual residential rent was AED 66,289. In terms of yields, International City Ph 1 leads with an estimated gross yield of 8.7 percent for flats, followed by Town Square at 7.0 percent and Dubai Sports City at 6.6 percent.\n\nThe watch list highlights Al Yufrah 1 with a 21.8 percent increase in median price per square foot over twelve weeks. Conversely, Saih Shuaib 1 saw a 29.2 percent decline in the same metric. Anomaly monitoring identified 901 sales in the last 60 days priced more than 35 percent away from their comparable cell median. These figures are derived from registered DLD data and Ejari contracts, using medians and benchmark filters that exclude bulk deals, partial shares, and statistical outliers.",
   "facts": {
     "as_of": "2026-12-05",
     "coverage_from": "2026-01-01",
@@ -36,9 +36,9 @@
     "top_areas_by_sales": [
       {
         "area": "Jumeirah Village Circle",
-        "sales_12w": 2466,
+        "sales_12w": 2464,
         "median_ppsqft_12w": 1463.7,
-        "ppsqft_change_12w": 0.031,
+        "ppsqft_change_12w": 0.032,
         "gross_yield_est": 0.062
       },
       {
@@ -52,7 +52,7 @@
         "area": "Business Bay",
         "sales_12w": 1537,
         "median_ppsqft_12w": 2142.05,
-        "ppsqft_change_12w": -0.002,
+        "ppsqft_change_12w": -0.001,
         "gross_yield_est": 0.052
       },
       {
@@ -71,8 +71,8 @@
       },
       {
         "area": "Dubai Land Residence Complex",
-        "sales_12w": 1121,
-        "median_ppsqft_12w": 1434.8,
+        "sales_12w": 1120,
+        "median_ppsqft_12w": 1434.4,
         "ppsqft_change_12w": 0.041,
         "gross_yield_est": null
       },

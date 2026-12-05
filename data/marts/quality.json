@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-05T11:00:04+00:00",
+  "generated_at_utc": "2026-12-05T14:33:58+00:00",
   "checks": [
     {
       "check": "Transactions loaded",
       "status": "PASS",
-      "detail": "207,919 rows, 2026-01-01 to 2026-12-05"
+      "detail": "207,922 rows, 2026-01-01 to 2026-12-05"
     },
     {
       "check": "Rent contracts loaded",
       "status": "PASS",
-      "detail": "839,867 rows, 2026-01-01 to 2026-12-04"
+      "detail": "839,868 rows, 2026-01-01 to 2026-12-04"
     },
     {
       "check": "Transactions fresh within 3 days",
@@ -89,15 +89,15 @@
   ],
   "profile": {
     "transactions": {
-      "rows": 207919,
-      "sales": 147665,
+      "rows": 207922,
+      "sales": 147668,
       "mortgages": 45987,
       "areas": 251,
       "projects": 3355,
-      "offplan_share_of_sales": 0.6651271459045813,
+      "offplan_share_of_sales": 0.6651204052333614,
       "procedures": {
-        "Sell - Pre registration": 98216,
-        "Sale": 37562,
+        "Sell - Pre registration": 98217,
+        "Sale": 37564,
         "Mortgage Registration": 30530,
         "Delayed Sell": 11555,
         "Grant": 7369,
@@ -109,8 +109,8 @@
       }
     },
     "rents": {
-      "rows": 839867,
-      "renewal_share": 0.5499418360287998,
+      "rows": 839868,
+      "renewal_share": 0.5499411812332414,
       "areas": 198,
       "usage": {
         "Residential": 563412,
@@ -121,7 +121,7 @@
         "Health Facility": 89
       },
       "sub_types": {
-        "Flat": 554335,
+        "Flat": 554336,
         "Office": 113639,
         "Shop": 60086,
         "Villa": 55483,
