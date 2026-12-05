@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-04T06:09:07+00:00",
+  "generated_at_utc": "2026-12-05T11:00:04+00:00",
   "checks": [
     {
       "check": "Transactions loaded",
       "status": "PASS",
-      "detail": "207,525 rows, 2026-01-01 to 2026-12-04"
+      "detail": "207,919 rows, 2026-01-01 to 2026-12-05"
     },
     {
       "check": "Rent contracts loaded",
       "status": "PASS",
-      "detail": "837,432 rows, 2026-01-01 to 2026-12-03"
+      "detail": "839,867 rows, 2026-01-01 to 2026-12-04"
     },
     {
       "check": "Transactions fresh within 3 days",
@@ -39,7 +39,7 @@
     {
       "check": "Portfolio blocks excluded from benchmarks (< 3% of sales)",
       "status": "PASS",
-      "detail": "1.31% of sales sit in same-day blocks of 10+ ready units at one AED/sqft; kept in volumes, out of benchmarks"
+      "detail": "1.30% of sales sit in same-day blocks of 10+ ready units at one AED/sqft; kept in volumes, out of benchmarks"
     },
     {
       "check": "Sale price completeness >= 99%",
@@ -59,7 +59,7 @@
     {
       "check": "Sales outlier rate < 5%",
       "status": "PASS",
-      "detail": "1.77% flagged by robust z-score"
+      "detail": "1.78% flagged by robust z-score"
     },
     {
       "check": "Rents ROOMS null (known gateway gap; size bands used instead)",
@@ -69,7 +69,7 @@
     {
       "check": "Bulk leases share < 15%",
       "status": "PASS",
-      "detail": "5.6% of contracts cover >1 property"
+      "detail": "5.5% of contracts cover >1 property"
     },
     {
       "check": "Benchmark-eligible share of residential rents >= 60%",
@@ -79,7 +79,7 @@
     {
       "check": "Sales in communities with rent coverage >= 70% (after crosswalk)",
       "status": "PASS",
-      "detail": "74.3% of sales can be matched to Ejari benchmarks"
+      "detail": "74.2% of sales can be matched to Ejari benchmarks"
     },
     {
       "check": "Weekly volume within 50-200% of median (last full week)",
@@ -89,28 +89,28 @@
   ],
   "profile": {
     "transactions": {
-      "rows": 207525,
-      "sales": 147313,
-      "mortgages": 45966,
+      "rows": 207919,
+      "sales": 147665,
+      "mortgages": 45987,
       "areas": 251,
-      "projects": 3354,
-      "offplan_share_of_sales": 0.6644831073971748,
+      "projects": 3355,
+      "offplan_share_of_sales": 0.6651271459045813,
       "procedures": {
-        "Sell - Pre registration": 97887,
-        "Sale": 37545,
-        "Mortgage Registration": 30511,
-        "Delayed Sell": 11549,
-        "Grant": 7357,
-        "Delayed Mortgage": 4414,
+        "Sell - Pre registration": 98216,
+        "Sale": 37562,
+        "Mortgage Registration": 30530,
+        "Delayed Sell": 11555,
+        "Grant": 7369,
+        "Delayed Mortgage": 4416,
         "Portfolio Mortgage Registration": 4222,
-        "Development Registration Pre-Registration": 2244,
+        "Development Registration Pre-Registration": 2253,
         "Modify Mortgage": 1955,
         "Grant Pre-Registration": 1616
       }
     },
     "rents": {
-      "rows": 837432,
-      "renewal_share": 0.5499431595640004,
+      "rows": 839867,
+      "renewal_share": 0.5499418360287998,
       "areas": 198,
       "usage": {
         "Residential": 563412,
@@ -121,14 +121,14 @@
         "Health Facility": 89
       },
       "sub_types": {
-        "Flat": 552597,
-        "Office": 113384,
-        "Shop": 59958,
-        "Villa": 55308,
-        "Labor Camps": 19306,
-        "Warehouse": 8549,
-        "Hotel": 7134,
-        "Studio ": 6547
+        "Flat": 554335,
+        "Office": 113639,
+        "Shop": 60086,
+        "Villa": 55483,
+        "Labor Camps": 19362,
+        "Warehouse": 8571,
+        "Hotel": 7161,
+        "Studio ": 6566
       }
     }
   },
