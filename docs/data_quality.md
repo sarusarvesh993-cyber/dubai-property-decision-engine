@@ -1,11 +1,11 @@
 # Data quality report
 
-_Generated 2026-12-05T14:33:58+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-06T10:40:45+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 207,922 rows, 2026-01-01 to 2026-12-05 |
-| Rent contracts loaded | PASS | 839,868 rows, 2026-01-01 to 2026-12-04 |
+| Transactions loaded | PASS | 207,963 rows, 2026-01-01 to 2026-12-06 |
+| Rent contracts loaded | PASS | 841,303 rows, 2026-01-01 to 2026-12-05 |
 | Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Transaction duplicates < 0.5% (outside multi-unit deals) | PASS | 0.00% duplicate rows on id+price+size+procedure among single-unit transactions |
@@ -27,16 +27,16 @@ _Generated 2026-12-05T14:33:58+00:00. Regenerated on every pipeline run._
 ```json
 {
   "transactions": {
-    "rows": 207922,
-    "sales": 147668,
-    "mortgages": 45987,
+    "rows": 207963,
+    "sales": 147707,
+    "mortgages": 45989,
     "areas": 251,
     "projects": 3355,
-    "offplan_share_of_sales": 0.6651204052333614,
+    "offplan_share_of_sales": 0.6651885151008415,
     "procedures": {
-      "Sell - Pre registration": 98217,
-      "Sale": 37564,
-      "Mortgage Registration": 30530,
+      "Sell - Pre registration": 98253,
+      "Sale": 37567,
+      "Mortgage Registration": 30532,
       "Delayed Sell": 11555,
       "Grant": 7369,
       "Delayed Mortgage": 4416,
@@ -47,8 +47,8 @@ _Generated 2026-12-05T14:33:58+00:00. Regenerated on every pipeline run._
     }
   },
   "rents": {
-    "rows": 839868,
-    "renewal_share": 0.5499411812332414,
+    "rows": 841303,
+    "renewal_share": 0.5498779868846302,
     "areas": 198,
     "usage": {
       "Residential": 563412,
@@ -59,14 +59,14 @@ _Generated 2026-12-05T14:33:58+00:00. Regenerated on every pipeline run._
       "Health Facility": 89
     },
     "sub_types": {
-      "Flat": 554336,
-      "Office": 113639,
-      "Shop": 60086,
-      "Villa": 55483,
-      "Labor Camps": 19362,
-      "Warehouse": 8571,
-      "Hotel": 7161,
-      "Studio ": 6566
+      "Flat": 555415,
+      "Office": 113740,
+      "Shop": 60184,
+      "Villa": 55582,
+      "Labor Camps": 19370,
+      "Warehouse": 8582,
+      "Hotel": 7171,
+      "Studio ": 6585
     }
   }
 }

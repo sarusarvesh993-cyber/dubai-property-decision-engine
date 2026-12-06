@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-05T14:33:58+00:00",
+  "generated_at_utc": "2026-12-06T10:40:45+00:00",
   "checks": [
     {
       "check": "Transactions loaded",
       "status": "PASS",
-      "detail": "207,922 rows, 2026-01-01 to 2026-12-05"
+      "detail": "207,963 rows, 2026-01-01 to 2026-12-06"
     },
     {
       "check": "Rent contracts loaded",
       "status": "PASS",
-      "detail": "839,868 rows, 2026-01-01 to 2026-12-04"
+      "detail": "841,303 rows, 2026-01-01 to 2026-12-05"
     },
     {
       "check": "Transactions fresh within 3 days",
@@ -89,16 +89,16 @@
   ],
   "profile": {
     "transactions": {
-      "rows": 207922,
-      "sales": 147668,
-      "mortgages": 45987,
+      "rows": 207963,
+      "sales": 147707,
+      "mortgages": 45989,
       "areas": 251,
       "projects": 3355,
-      "offplan_share_of_sales": 0.6651204052333614,
+      "offplan_share_of_sales": 0.6651885151008415,
       "procedures": {
-        "Sell - Pre registration": 98217,
-        "Sale": 37564,
-        "Mortgage Registration": 30530,
+        "Sell - Pre registration": 98253,
+        "Sale": 37567,
+        "Mortgage Registration": 30532,
         "Delayed Sell": 11555,
         "Grant": 7369,
         "Delayed Mortgage": 4416,
@@ -109,8 +109,8 @@
       }
     },
     "rents": {
-      "rows": 839868,
-      "renewal_share": 0.5499411812332414,
+      "rows": 841303,
+      "renewal_share": 0.5498779868846302,
       "areas": 198,
       "usage": {
         "Residential": 563412,
@@ -121,14 +121,14 @@
         "Health Facility": 89
       },
       "sub_types": {
-        "Flat": 554336,
-        "Office": 113639,
-        "Shop": 60086,
-        "Villa": 55483,
-        "Labor Camps": 19362,
-        "Warehouse": 8571,
-        "Hotel": 7161,
-        "Studio ": 6566
+        "Flat": 555415,
+        "Office": 113740,
+        "Shop": 60184,
+        "Villa": 55582,
+        "Labor Camps": 19370,
+        "Warehouse": 8582,
+        "Hotel": 7171,
+        "Studio ": 6585
       }
     }
   },
