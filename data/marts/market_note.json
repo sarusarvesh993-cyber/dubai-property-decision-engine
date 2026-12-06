@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-06T10:40:49+00:00",
+  "generated_at_utc": "2026-12-06T14:35:58+00:00",
   "as_of": "2026-12-06",
-  "source": "groq | qwen/qwen3.8-27b | 1.8s",
-  "text": "Registered residential sales totaled 12,356 units valued at AED 36,713,479,005 in the last four weeks, representing a 4.7 percent increase in volume and a 5.1 percent rise in value compared to the previous four weeks. Mortgage registrations were recorded separately at 5,745, distinct from the sales count. The off-plan share of transactions stood at 57.0 percent, slightly lower than the 58.4 percent observed in the prior period.\n\nThe median residential price per square foot reached AED 1,700, marking a 0.4 percent increase from the previous four-week median of AED 1,693. Top performing areas by sales volume over twelve weeks include Jumeirah Village Circle with 2,459 sales and Dubai South with 2,350 sales. Jumeirah Village Circle recorded a 3.2 percent price increase, while Dubai South saw a 6.3 percent decline in median pricing over the same period.\n\nRental activity showed 103,817 Ejari contracts registered, with renewals accounting for 53.1 percent of the total. The median residential rent was AED 66,289 per year. Estimated gross yields for flats were highest in International City Phase 1 at 8.7 percent, followed by Town Square at 7.0 percent and Dubai Sports City at 6.6 percent. These yield figures are based on median rents and prices for the specified property sub-types.\n\nThe watch list highlights Al Yufrah 1 with a 21.8 percent price increase and Tecom Site A with a 14.2 percent rise over twelve weeks. Conversely, Saih Shuaib 1 cooled by 29.6 percent and Al Hebiah First by 18.3 percent. The anomaly monitor flagged 886 sales in the last 60 days priced more than 35 percent away from comparable medians. Figures are derived from registered DLD data and Ejari contracts, using medians and benchmark filters that exclude bulk deals, partial shares, mortgages, gifts, and statistical outliers.",
+  "source": "groq | openai/gpt-oss-120b | 1.8s",
+  "text": "Activity in the last four full weeks showed 12,",
   "facts": {
     "as_of": "2026-12-06",
     "coverage_from": "2026-01-01",

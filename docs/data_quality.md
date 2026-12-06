@@ -1,6 +1,6 @@
 # Data quality report
 
-_Generated 2026-12-06T10:40:45+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-06T14:35:56+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
