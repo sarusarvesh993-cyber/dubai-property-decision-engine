@@ -76,7 +76,7 @@ export default function Home() {
         <div className="card kpi">
           <div className="label">Median residential rent</div>
           <div className="value">{r ? fmtAed(r.median_rent_res) : "n/a"}</div>
-          <div className="delta flat">{r ? `${r.median_rent_psqft_res.toFixed(0)} AED/sqft/yr` : ""}</div>
+          <div className="delta flat">{r?.median_rent_psqft_res != null ? `${r.median_rent_psqft_res.toFixed(0)} AED/sqft/yr` : "rent per sqft unavailable"}</div>
         </div>
       </section>
 
