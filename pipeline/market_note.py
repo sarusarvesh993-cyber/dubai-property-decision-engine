@@ -38,6 +38,16 @@ def _fmt(x: float | None, digits: int = 0) -> str:
     return "n/a" if x is None or pd.isna(x) else f"{x:,.{digits}f}"
 
 
+def _round_or_none(x, digits: int = 0):
+    """Round a possibly-missing aggregate; NaN (e.g. no residential rents in the window) becomes None.
+
+    round(float(NaN)) raises ValueError, which crashed the daily refresh when the
+    last four full rent weeks had no residential median. Missing stays missing:
+    _clean keeps it as null in facts and rules_note omits the clause.
+    """
+    return None if x is None or pd.isna(x) else round(float(x), digits)
+
+
 _MD_BOLD = re.compile(r"\*\*(.+?)\*\*|__(.+?)__")
 _MD_HEAD = re.compile(r"^\s{0,3}#{1,6}\s*", re.M)
 _MD_BULLET = re.compile(r"^\s*[-*\u2022]\s+", re.M)
@@ -126,8 +136,8 @@ def build_facts() -> dict:
         value = float(df["sales_value_aed"].sum())
         # Whole AED and rounded shares: the model quotes what it is given, so give it nothing awkward to quote.
         return {"sales": int(df["sales"].sum()), "value_aed": round(value), "value_aed_bn": round(value / 1e9, 2),
-                "mortgages": int(df["mortgages"].sum()), "offplan_share": round(float(df["offplan_share"].mean()), 3),
-                "median_ppsqft_res": round(float(df["median_ppsqft_res"].median()))}
+                "mortgages": int(df["mortgages"].sum()), "offplan_share": _round_or_none(df["offplan_share"].mean(), 3),
+                "median_ppsqft_res": _round_or_none(df["median_ppsqft_res"].median())}
 
     cur, prev = agg(last4), agg(prev4)
     # Same convention as the KPI cards (export_web): drop the current partial week of rent registrations too.
@@ -143,8 +153,8 @@ def build_facts() -> dict:
         "as_of": meta["tx_last_date"], "coverage_from": meta["tx_first_date"], "weeks_available": int(len(ws)),
         "last4w": cur, "prev4w": prev,
         "delta": {k: (round(cur[k] / prev[k] - 1, 3) if prev and prev.get(k) else None) for k in ("sales", "value_aed", "median_ppsqft_res")},
-        "rent_last4w": {"contracts": int(rl4["contracts"].sum()), "renewal_share": round(float(rl4["renewal_share"].mean()), 3),
-                        "median_rent_res": round(float(rl4["median_rent_res"].median()))} if len(rl4) else {},
+        "rent_last4w": {"contracts": int(rl4["contracts"].sum()), "renewal_share": _round_or_none(rl4["renewal_share"].mean(), 3),
+                        "median_rent_res": _round_or_none(rl4["median_rent_res"].median())} if len(rl4) else {},
         "top_areas_by_sales": areas.head(8)[["area", "sales_12w", "median_ppsqft_12w", "ppsqft_change_12w", "gross_yield_est"]]
             .round(3).to_dict("records"),
         "ranking_rule": f"communities with at least {RANK_MIN_N} eligible sales in both 12-week windows; yields also need {RANK_MIN_N} rent contracts of the same property type",
@@ -166,11 +176,16 @@ def rules_note(f: dict) -> str:
                      + (f" ({_pct(d.get('sales'))} vs the previous four weeks)." if p else "."))
         lines.append(f"Pricing: median residential price AED {_fmt(c['median_ppsqft_res'])}/sqft"
                      + (f" ({_pct(d.get('median_ppsqft_res'))} vs prior four weeks)." if p else ".")
-                     + f" Off-plan share {c['offplan_share'] * 100:.0f}%; {c['mortgages']:,} mortgage registrations.")
+                     + (f" Off-plan share {c['offplan_share'] * 100:.0f}%;" if c.get('offplan_share') is not None else "")
+                     + f" {c['mortgages']:,} mortgage registrations.")
     r = f.get("rent_last4w", {})
     if r:
-        lines.append(f"Rentals: {r['contracts']:,} Ejari contracts registered, renewals {r['renewal_share'] * 100:.0f}%, "
-                     f"median residential rent AED {_fmt(r['median_rent_res'])}/yr.")
+        parts = [f"Rentals: {r['contracts']:,} Ejari contracts registered"]
+        if r.get('renewal_share') is not None:
+            parts.append(f"renewals {r['renewal_share'] * 100:.0f}%")
+        if r.get('median_rent_res') is not None:
+            parts.append(f"median residential rent AED {_fmt(r['median_rent_res'])}/yr")
+        lines.append(", ".join(parts) + ".")
     if f.get("heating"):
         lines.append("Heating (12-week median AED/sqft change): " + "; ".join(f"{a['area']} {_pct(a['ppsqft_change_12w'])}" for a in f["heating"]) + ".")
     if f.get("cooling"):
