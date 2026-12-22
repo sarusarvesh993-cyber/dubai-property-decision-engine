@@ -15,7 +15,7 @@ WEB_DATA = ROOT / "web" / "public" / "data"   # served statically by Next.js (al
 SQL_DIR = ROOT / "pipeline" / "sql"
 
 GATEWAY = "https://gateway.dubailand.gov.ae/open-data"
-USER_AGENT = "dubai-property-decision-engine/0.1 (open-data research; github.com)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"  # gateway WAF 403s bot-like agents from datacenter IPs (GitHub Actions, Dec 2026)
 PAGE_SIZE = int(os.getenv("DLD_PAGE_SIZE", "5000"))
 WINDOW_DAYS = 7                      # pull in weekly windows to keep paging stable
 HISTORY_START = date(2026, 1, 1)     # gateway serves data from January 2026

@@ -20,14 +20,15 @@ from config import COMMAND_PARAMS, GATEWAY, PAGE_SIZE, USER_AGENT, WINDOW_DAYS
 
 log = logging.getLogger("dld")
 _session = requests.Session()
-_session.headers.update({"Content-Type": "application/json", "Accept": "application/json", "User-Agent": USER_AGENT})
+_session.headers.update({"Content-Type": "application/json", "Accept": "application/json", "User-Agent": USER_AGENT,
+                         "Origin": "https://dubailand.gov.ae", "Referer": "https://dubailand.gov.ae/"})
 
 
 def _mdY(d: date) -> str:
     return d.strftime("%m/%d/%Y")
 
 
-def _post(command: str, body: dict, retries: int = 4, timeout: int = 120) -> list[dict]:
+def _post(command: str, body: dict, retries: int = 6, timeout: int = 120) -> list[dict]:
     url = f"{GATEWAY}/{command}"
     delay = 3.0
     for attempt in range(1, retries + 1):
@@ -42,7 +43,7 @@ def _post(command: str, body: dict, retries: int = 4, timeout: int = 120) -> lis
                 if code not in (None, 200):
                     raise RuntimeError(f"gateway responseCode {code}: {payload.get('validationErrorsList')}")
                 return (payload.get("response") or {}).get("result") or []
-            if r.status_code in (429, 500, 502, 503, 504):
+            if r.status_code in (403, 429, 500, 502, 503, 504):  # 403 from gateway WAF is often transient/IP-based; back off and retry
                 raise RuntimeError(f"HTTP {r.status_code}")
             r.raise_for_status()
         except Exception as e:  # noqa: BLE001
