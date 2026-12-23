@@ -1,11 +1,11 @@
 # Data quality report
 
-_Generated 2026-12-23T09:00:42+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-23T12:33:35+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 214,706 rows, 2026-01-01 to 2026-12-23 |
-| Rent contracts loaded | PASS | 873,846 rows, 2026-01-01 to 2026-12-22 |
+| Transactions loaded | PASS | 215,092 rows, 2026-01-01 to 2026-12-23 |
+| Rent contracts loaded | PASS | 873,848 rows, 2026-01-01 to 2026-12-22 |
 | Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Transaction duplicates < 0.5% (outside multi-unit deals) | PASS | 0.00% duplicate rows on id+price+size+procedure among single-unit transactions |
@@ -14,8 +14,8 @@ _Generated 2026-12-23T09:00:42+00:00. Regenerated on every pipeline run._
 | Portfolio blocks excluded from benchmarks (< 3% of sales) | PASS | 1.27% of sales sit in same-day blocks of 10+ ready units at one AED/sqft; kept in volumes, out of benchmarks |
 | Sale price completeness >= 99% | PASS | 0.00% sales without price |
 | Sale size completeness >= 95% | PASS | 0.00% sales without size |
-| Benchmark-eligible share of sales 60-100% | PASS | 82.9% of sales eligible after bulk/plausibility/outlier filters |
-| Sales outlier rate < 5% | PASS | 1.79% flagged by robust z-score |
+| Benchmark-eligible share of sales 60-100% | PASS | 82.8% of sales eligible after bulk/plausibility/outlier filters |
+| Sales outlier rate < 5% | PASS | 1.82% flagged by robust z-score |
 | Rents ROOMS null (known gateway gap; size bands used instead) | PASS | 96% null |
 | Bulk leases share < 15% | PASS | 5.6% of contracts cover >1 property |
 | Benchmark-eligible share of residential rents >= 60% | PASS | 88.4% eligible |
@@ -27,28 +27,28 @@ _Generated 2026-12-23T09:00:42+00:00. Regenerated on every pipeline run._
 ```json
 {
   "transactions": {
-    "rows": 214706,
-    "sales": 152456,
-    "mortgages": 47547,
+    "rows": 215092,
+    "sales": 152717,
+    "mortgages": 47633,
     "areas": 251,
-    "projects": 3373,
-    "offplan_share_of_sales": 0.6657199454268773,
+    "projects": 3375,
+    "offplan_share_of_sales": 0.6657608517715775,
     "procedures": {
-      "Sell - Pre registration": 101493,
-      "Sale": 38728,
-      "Mortgage Registration": 31609,
-      "Delayed Sell": 11887,
-      "Grant": 7640,
-      "Delayed Mortgage": 4633,
+      "Sell - Pre registration": 101673,
+      "Sale": 38794,
+      "Mortgage Registration": 31671,
+      "Delayed Sell": 11902,
+      "Grant": 7660,
+      "Delayed Mortgage": 4648,
       "Portfolio Mortgage Registration": 4242,
-      "Development Registration Pre-Registration": 2288,
-      "Modify Mortgage": 2004,
+      "Development Registration Pre-Registration": 2289,
+      "Modify Mortgage": 2006,
       "Portfolio Mortgage Modification": 1675
     }
   },
   "rents": {
-    "rows": 873846,
-    "renewal_share": 0.5512412942326222,
+    "rows": 873848,
+    "renewal_share": 0.5512423213190395,
     "areas": 198,
     "usage": {
       "Residential": 563412,
@@ -59,7 +59,7 @@ _Generated 2026-12-23T09:00:42+00:00. Regenerated on every pipeline run._
       "Health Facility": 89
     },
     "sub_types": {
-      "Flat": 576900,
+      "Flat": 576902,
       "Office": 118203,
       "Shop": 62602,
       "Villa": 57650,
