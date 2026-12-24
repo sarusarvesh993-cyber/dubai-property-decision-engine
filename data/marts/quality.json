@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-24T09:05:48+00:00",
+  "generated_at_utc": "2026-12-24T12:41:14+00:00",
   "checks": [
     {
       "check": "Transactions loaded",
       "status": "PASS",
-      "detail": "215,612 rows, 2026-01-01 to 2026-12-24"
+      "detail": "216,025 rows, 2026-01-01 to 2026-12-24"
     },
     {
       "check": "Rent contracts loaded",
@@ -84,28 +84,28 @@
     {
       "check": "Weekly volume within 50-200% of median (last full week)",
       "status": "PASS",
-      "detail": "last full week 2,083 vs median 2,959"
+      "detail": "last full week 2,085 vs median 2,959"
     }
   ],
   "profile": {
     "transactions": {
-      "rows": 215612,
-      "sales": 153169,
-      "mortgages": 47684,
+      "rows": 216025,
+      "sales": 153462,
+      "mortgages": 47778,
       "areas": 251,
       "projects": 3376,
-      "offplan_share_of_sales": 0.6663097624192885,
+      "offplan_share_of_sales": 0.6664060158215063,
       "procedures": {
-        "Sell - Pre registration": 102058,
-        "Sale": 38840,
-        "Mortgage Registration": 31709,
-        "Delayed Sell": 11923,
-        "Grant": 7675,
-        "Delayed Mortgage": 4655,
+        "Sell - Pre registration": 102268,
+        "Sale": 38901,
+        "Mortgage Registration": 31769,
+        "Delayed Sell": 11944,
+        "Grant": 7688,
+        "Delayed Mortgage": 4672,
         "Portfolio Mortgage Registration": 4242,
-        "Development Registration Pre-Registration": 2289,
-        "Modify Mortgage": 2008,
-        "Portfolio Mortgage Modification": 1675
+        "Development Registration Pre-Registration": 2291,
+        "Modify Mortgage": 2011,
+        "Grant Pre-Registration": 1680
       }
     },
     "rents": {

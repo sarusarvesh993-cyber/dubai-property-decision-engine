@@ -1,10 +1,10 @@
 # Data quality report
 
-_Generated 2026-12-24T09:05:48+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-24T12:41:14+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 215,612 rows, 2026-01-01 to 2026-12-24 |
+| Transactions loaded | PASS | 216,025 rows, 2026-01-01 to 2026-12-24 |
 | Rent contracts loaded | PASS | 877,854 rows, 2026-01-01 to 2026-12-23 |
 | Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
@@ -20,30 +20,30 @@ _Generated 2026-12-24T09:05:48+00:00. Regenerated on every pipeline run._
 | Bulk leases share < 15% | PASS | 5.6% of contracts cover >1 property |
 | Benchmark-eligible share of residential rents >= 60% | PASS | 88.4% eligible |
 | Sales in communities with rent coverage >= 70% (after crosswalk) | PASS | 74.2% of sales can be matched to Ejari benchmarks |
-| Weekly volume within 50-200% of median (last full week) | PASS | last full week 2,083 vs median 2,959 |
+| Weekly volume within 50-200% of median (last full week) | PASS | last full week 2,085 vs median 2,959 |
 
 ## Profile
 
 ```json
 {
   "transactions": {
-    "rows": 215612,
-    "sales": 153169,
-    "mortgages": 47684,
+    "rows": 216025,
+    "sales": 153462,
+    "mortgages": 47778,
     "areas": 251,
     "projects": 3376,
-    "offplan_share_of_sales": 0.6663097624192885,
+    "offplan_share_of_sales": 0.6664060158215063,
     "procedures": {
-      "Sell - Pre registration": 102058,
-      "Sale": 38840,
-      "Mortgage Registration": 31709,
-      "Delayed Sell": 11923,
-      "Grant": 7675,
-      "Delayed Mortgage": 4655,
+      "Sell - Pre registration": 102268,
+      "Sale": 38901,
+      "Mortgage Registration": 31769,
+      "Delayed Sell": 11944,
+      "Grant": 7688,
+      "Delayed Mortgage": 4672,
       "Portfolio Mortgage Registration": 4242,
-      "Development Registration Pre-Registration": 2289,
-      "Modify Mortgage": 2008,
-      "Portfolio Mortgage Modification": 1675
+      "Development Registration Pre-Registration": 2291,
+      "Modify Mortgage": 2011,
+      "Grant Pre-Registration": 1680
     }
   },
   "rents": {
