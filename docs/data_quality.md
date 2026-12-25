@@ -1,10 +1,10 @@
 # Data quality report
 
-_Generated 2026-12-25T09:18:44+00:00. Regenerated on every pipeline run._
+_Generated 2026-12-25T12:27:47+00:00. Regenerated on every pipeline run._
 
 | Check | Status | Detail |
 |---|---|---|
-| Transactions loaded | PASS | 216,740 rows, 2026-01-01 to 2026-12-25 |
+| Transactions loaded | PASS | 216,742 rows, 2026-01-01 to 2026-12-25 |
 | Rent contracts loaded | PASS | 881,616 rows, 2026-01-01 to 2026-12-24 |
 | Transactions fresh within 3 days | PASS | latest registration 0 day(s) old |
 | Rents fresh within 3 days | PASS | latest registration 0 day(s) old |
@@ -27,14 +27,14 @@ _Generated 2026-12-25T09:18:44+00:00. Regenerated on every pipeline run._
 ```json
 {
   "transactions": {
-    "rows": 216740,
-    "sales": 154017,
+    "rows": 216742,
+    "sales": 154018,
     "mortgages": 47869,
     "areas": 251,
     "projects": 3379,
-    "offplan_share_of_sales": 0.6671341475291689,
+    "offplan_share_of_sales": 0.6671363087431339,
     "procedures": {
-      "Sell - Pre registration": 102750,
+      "Sell - Pre registration": 102751,
       "Sale": 38958,
       "Mortgage Registration": 31822,
       "Delayed Sell": 11960,

@@ -1,5 +1,5 @@
 {
-  "computed_at_utc": "2026-12-25T09:18:43+00:00",
+  "computed_at_utc": "2026-12-25T12:27:45+00:00",
   "test_window": {
     "from": "2026-11-28",
     "to": "2026-12-25",
@@ -9,13 +9,13 @@
   "min_cell_n": 8,
   "history_days_available": 357,
   "overall": {
-    "n_test": 6718,
-    "n_covered": 6702,
+    "n_test": 6719,
+    "n_covered": 6703,
     "coverage": 0.9976,
     "mdape": 0.0869,
     "mape": 0.1743,
-    "within_p25_p75": 0.3581,
-    "within_p10_p90": 0.6025,
+    "within_p25_p75": 0.358,
+    "within_p10_p90": 0.6024,
     "median_bias": 0.0123,
     "share_within_10pct": 0.5345,
     "share_within_20pct": 0.708,
@@ -24,17 +24,17 @@
   },
   "by_level": {
     "L0 project": {
-      "n_test": 3396,
-      "n_covered": 3396,
+      "n_test": 3397,
+      "n_covered": 3397,
       "coverage": 1.0,
       "mdape": 0.0451,
       "mape": 0.0695,
-      "within_p25_p75": 0.412,
-      "within_p10_p90": 0.702,
+      "within_p25_p75": 0.4118,
+      "within_p10_p90": 0.7018,
       "median_bias": -0.0017,
       "share_within_10pct": 0.7739,
       "share_within_20pct": 0.9399,
-      "baseline_mdape": 0.1822,
+      "baseline_mdape": 0.1821,
       "baseline_mape": 0.275
     },
     "L1 area x type x bedrooms": {
@@ -82,18 +82,18 @@
   },
   "by_sub_type": {
     "Flat": {
-      "n_test": 6184,
-      "n_covered": 6176,
+      "n_test": 6185,
+      "n_covered": 6177,
       "coverage": 0.9987,
       "mdape": 0.0909,
       "mape": 0.1799,
-      "within_p25_p75": 0.3543,
-      "within_p10_p90": 0.586,
+      "within_p25_p75": 0.3542,
+      "within_p10_p90": 0.5859,
       "median_bias": 0.0153,
-      "share_within_10pct": 0.5246,
+      "share_within_10pct": 0.5247,
       "share_within_20pct": 0.6982,
-      "baseline_mdape": 0.2169,
-      "baseline_mape": 0.3105
+      "baseline_mdape": 0.2166,
+      "baseline_mape": 0.3104
     },
     "Villa": {
       "n_test": 534,
@@ -126,15 +126,15 @@
       "baseline_mape": 0.3945
     },
     "off-plan": {
-      "n_test": 5150,
-      "n_covered": 5146,
+      "n_test": 5151,
+      "n_covered": 5147,
       "coverage": 0.9992,
       "mdape": 0.0827,
       "mape": 0.1788,
-      "within_p25_p75": 0.3201,
-      "within_p10_p90": 0.5581,
+      "within_p25_p75": 0.32,
+      "within_p10_p90": 0.558,
       "median_bias": 0.0163,
-      "share_within_10pct": 0.5441,
+      "share_within_10pct": 0.5442,
       "share_within_20pct": 0.699,
       "baseline_mdape": 0.2089,
       "baseline_mape": 0.2893

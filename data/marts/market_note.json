@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-25T09:18:47+00:00",
+  "generated_at_utc": "2026-12-25T12:27:49+00:00",
   "as_of": "2026-12-25",
   "source": "groq | qwen/qwen3.8-27b | 1.1s",
-  "text": "Registered residential sales totaled 7,008 units valued at AED 20,661,039,464 in the final four weeks, representing a 46.4 percent decrease from the prior period. Mortgage registrations were recorded separately at 2,912. The off-plan share of sales volume rose to 63.4 percent, up from 56.8 percent in the previous four weeks.\n\nThe median residential price per square foot increased by 1.9 percent to AED 1,767. In the rental market, 58,172 Ejari contracts were registered with a renewal share of 57.4 percent. The median residential rent figure is not available in the current dataset.\n\nTop performing areas by sales volume include Jumeirah Village Circle with 2,305 transactions and Dubai South with 2,136. Wadi Al Safa 7 showed the strongest price momentum with a 17.5 percent increase in median price per square foot over twelve weeks. Conversely, Al Rowaiyah First experienced a 51.1 percent decline in median pricing. International City Phase 1 recorded the highest estimated gross yield at 8.7 percent for flats.\n\nInvestors should monitor the 947 anomalous sales identified in the last 60 days that deviate significantly from comparable medians. These figures are derived from registered DLD data and Ejari contracts using median calculations. Benchmarks exclude bulk deals, partial shares, portfolio blocks, mortgages, gifts, and statistical outliers to ensure data integrity.",
+  "text": "Registered residential sales totaled 7,008 units valued at AED 20,661,039,464 in the final four weeks, representing a 46.4 percent decline in volume and a 45.3 percent drop in value compared to the preceding period. Mortgage registrations were recorded separately at 2,912, distinct from the sales count. The off-plan share of transactions reached 63.4 percent, up from 56.8 percent in the previous four weeks.\n\nThe median residential price per square foot rose to AED 1,767, marking a 1.9 percent increase over the prior four-week median of AED 1,734. This price appreciation occurred despite the significant contraction in transaction volume. The shift toward off-plan inventory suggests a changing composition of registered deals, with the higher share of pre-completion units influencing the overall market mix during this period.\n\nRental activity remained robust with 58,172 Ejari contracts registered, where 57.4 percent were renewals. Estimated gross yields for flats show International City Ph 1 leading at 8.7 percent, followed by Town Square at 7.0 percent and Dubai Sports City at 6.5 percent. Median rents in these top-yield areas range from AED 38,000 to AED 80,000, reflecting varied price points across the yield spectrum.\n\nThe watch list highlights Wadi Al Safa 7 with a 17.5 percent 12-week price increase, while Al Rowaiyah First cooled by 51.1 percent. Anomaly monitoring flagged 947 sales in the last 60 days priced more than 35 percent away from comparable medians. These figures are derived from registered DLD data and Ejari contracts, using medians and benchmark filters that exclude bulk deals, partial shares, and statistical outliers.",
   "facts": {
     "as_of": "2026-12-25",
     "coverage_from": "2026-01-01",
@@ -36,9 +36,9 @@
     "top_areas_by_sales": [
       {
         "area": "Jumeirah Village Circle",
-        "sales_12w": 2305,
-        "median_ppsqft_12w": 1494.8,
-        "ppsqft_change_12w": 0.059,
+        "sales_12w": 2306,
+        "median_ppsqft_12w": 1494.95,
+        "ppsqft_change_12w": 0.06,
         "gross_yield_est": 0.061
       },
       {
