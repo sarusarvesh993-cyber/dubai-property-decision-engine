@@ -10,6 +10,8 @@ Facts learned the hard way (and verified 2026-09-28):
 from __future__ import annotations
 
 import logging
+import os
+import random
 import time
 from datetime import date, timedelta
 from typing import Iterator
@@ -19,19 +21,42 @@ import requests
 from config import COMMAND_PARAMS, GATEWAY, PAGE_SIZE, USER_AGENT, WINDOW_DAYS
 
 log = logging.getLogger("dld")
-_session = requests.Session()
-_session.headers.update({"Content-Type": "application/json", "Accept": "application/json", "User-Agent": USER_AGENT,
-                         "Origin": "https://dubailand.gov.ae", "Referer": "https://dubailand.gov.ae/"})
+_HEADERS = {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": USER_AGENT,
+            "Origin": "https://dubailand.gov.ae", "Referer": "https://dubailand.gov.ae/"}
+
+
+def _new_session() -> requests.Session:
+    s = requests.Session()
+    s.headers.update(_HEADERS)
+    return s
+
+
+_session = _new_session()
 
 
 def _mdY(d: date) -> str:
     return d.strftime("%m/%d/%Y")
 
 
-def _post(command: str, body: dict, retries: int = 6, timeout: int = 120) -> list[dict]:
+def _post(command: str, body: dict, retries: int | None = None, timeout: int = 120) -> list[dict]:
+    """POST with long, patient retries.
+
+    The gateway WAF sometimes 403s datacenter IPs (GitHub Actions) for stretches
+    of an hour or more (26 Dec 2026: both scheduled runs plus a manual re-run all
+    failed inside 2 minutes with the old 6 attempts / 93s of back-off, while the
+    same code had worked 23-25 Dec). Waiting inside the run is cheap - the
+    workflow allows 330 minutes - so ride out a temporary block instead of
+    losing the whole day's refresh: 16 attempts, back-off 5s doubling to a
+    300s cap with jitter, roughly 50 minutes of waiting in the worst case.
+    DLD_RETRIES overrides the attempt count (e.g. small values for local smoke runs).
+    """
+    global _session
+    if retries is None:
+        retries = int(os.getenv("DLD_RETRIES", "16"))
     url = f"{GATEWAY}/{command}"
-    delay = 3.0
+    delay = 5.0
     for attempt in range(1, retries + 1):
+        retry_after = None
         try:
             r = _session.post(url, json=body, timeout=timeout)
             if r.status_code == 200:
@@ -44,14 +69,20 @@ def _post(command: str, body: dict, retries: int = 6, timeout: int = 120) -> lis
                     raise RuntimeError(f"gateway responseCode {code}: {payload.get('validationErrorsList')}")
                 return (payload.get("response") or {}).get("result") or []
             if r.status_code in (403, 429, 500, 502, 503, 504):  # 403 from gateway WAF is often transient/IP-based; back off and retry
+                retry_after = r.headers.get("Retry-After")
                 raise RuntimeError(f"HTTP {r.status_code}")
             r.raise_for_status()
         except Exception as e:  # noqa: BLE001
             if attempt == retries:
                 raise
-            log.warning("%s attempt %d failed (%s); retrying in %.0fs", command, attempt, e, delay)
-            time.sleep(delay)
-            delay *= 2
+            wait = delay * random.uniform(0.8, 1.2)  # jitter, so retries do not land in lockstep
+            if retry_after and str(retry_after).isdigit():
+                wait = max(wait, float(retry_after))
+            log.warning("%s attempt %d/%d failed (%s); retrying in %.0fs", command, attempt, retries, e, wait)
+            time.sleep(wait)
+            delay = min(delay * 2, 300.0)
+            if attempt % 4 == 0:
+                _session = _new_session()  # fresh connection pool; a poisoned keep-alive can pin the block
     return []
 
 
